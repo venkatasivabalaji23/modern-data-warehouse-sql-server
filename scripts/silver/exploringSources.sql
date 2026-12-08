@@ -1,12 +1,15 @@
 /*
-
+=========================================================
 Purpose:
+=========================================================
 Inspect sample records from the Bronze CRM and ERP tables in the
 DataWarehouse database. Use this script to understand the available
 columns, example values, and possible key fields before cleaning,
 transforming, or joining the data.
 
+=========================================================
 How to use:
+=========================================================
 1. Connect to SQL Server and make sure the DataWarehouse database is available.
 2. Run one query at a time, or run the whole script to inspect all listed tables.
 3. Compare key columns across tables to investigate possible relationships.
